@@ -53,6 +53,7 @@ The names can differ slightly between Voicemeeter, Banana and Potato (for exampl
 - **Hear it yourself.** Sounds also play in your headphones, and previews play only for you.
 - **Starts with Windows** (optional), quietly in the tray, so your hotkeys are always ready.
 - **Updates itself.** SoundSpam tells you when a new version is out and installs it with one click. See what changed in the What's new window.
+- **Crash reports.** If SoundSpam ever closes unexpectedly, it saves a report on your PC and shows it the next time you open it, ready to copy into a bug report. Nothing is sent anywhere.
 
 ---
 
@@ -80,7 +81,7 @@ The overlay can't draw over games running in exclusive fullscreen. Switch the ga
 Check that Discord's Input Device is `CABLE Output` and SoundSpam's "Output to Discord" is `CABLE Input` (with Voicemeeter: `VoiceMeeter Output` and `VoiceMeeter Input`, with B1 on for the virtual input strip). If sounds get cut off, turn off Discord's Noise Suppression and Automatic Input Sensitivity.
 
 **Does SoundSpam collect any data?**
-No. Your sounds and settings stay on your PC, and nothing is uploaded. SoundSpam only goes online to check for updates and to download sounds you ask for.
+No. Your sounds, settings and crash reports stay on your PC, and nothing is uploaded. SoundSpam only goes online to check for updates and to download sounds you ask for.
 
 **Which audio files work?**
 MP3, WAV, M4A, AAC, WMA, FLAC and AIFF out of the box. For MKV, WebM, OGG and Opus, SoundSpam can download the free ffmpeg tool for you (it asks first).
@@ -92,7 +93,7 @@ Windows Settings → Apps → SoundSpam → Uninstall. At the end it asks whethe
 
 ## Found a bug or have an idea?
 
-[Open an issue](https://github.com/Frostymoon/SoundSpam/issues) and include your SoundSpam version (Settings → Updates) and your Windows version.
+[Open an issue](https://github.com/Frostymoon/SoundSpam/issues) and include your SoundSpam version (Settings → Updates) and your Windows version. If SoundSpam crashed, click **Copy report** in the window that appears when you open it again and paste the report into the issue. Older reports are in `%AppData%\SoundSpam\crash-reports`.
 
 ---
 
