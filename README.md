@@ -25,18 +25,20 @@ Done. Add a sound, double-click it, and everyone in the call hears it.
 
 ### Using Voicemeeter instead
 
-If you already route your audio through [Voicemeeter](https://vb-audio.com/Voicemeeter/) (also free, from the same makers), you don't need VB-CABLE. Voicemeeter already sends your mic to Discord, so SoundSpam only adds the sounds:
+If you already route your audio through [Voicemeeter](https://vb-audio.com/Voicemeeter/) (also free, from the same makers), you don't need VB-CABLE. Voicemeeter already sends your mic to Discord, so SoundSpam only adds the sounds.
 
-1. **In SoundSpam** → Settings → Audio:
-   - **Output to Discord** → `VoiceMeeter Input`
-   - **Your microphone** → `(No microphone)`. Voicemeeter already carries your mic; picking it here too would make you sound doubled.
-   - **Headphones** → your real headphones or speakers
-2. **In Voicemeeter:**
-   - On the **Voicemeeter Input** (virtual input) strip, turn on **B1** so the sounds go to Discord. Turn its **A** buttons off, since SoundSpam already plays the sounds in your headphones (otherwise you hear them twice).
-   - Your mic's strip should also have **B1** on, as usual.
-3. **In Discord** → Input Device → `VoiceMeeter Output` (Voicemeeter's B1), and turn off Noise Suppression and Automatic Input Sensitivity as above.
+In SoundSpam, open **Settings → Audio** and pick your Voicemeeter edition under **My audio setup**. SoundSpam fills in the right devices and shows the steps for that edition. For **Banana** and **Potato** they are:
 
-The names can differ slightly between Voicemeeter, Banana and Potato (for example `VoiceMeeter Input` vs. `VoiceMeeter VAIO`), but the idea is the same: SoundSpam → Voicemeeter's virtual input → B1 → Discord.
+1. **In SoundSpam:** Output to Discord → `Voicemeeter AUX Input`, Your microphone → `(No microphone)` (Voicemeeter already carries your mic; picking it here too would make you sound doubled), Headphones → `Windows default`.
+2. **In Windows** → Settings → System → Sound → Output → `Voicemeeter Input`, so all PC audio goes through Voicemeeter.
+3. **In Voicemeeter:**
+   - **A1** (top right) → your headphones.
+   - **Hardware Input 1** → your mic, with **B1** on and **A1** off.
+   - **Voicemeeter Input** strip (your PC audio) → **A1** on, **B1** off, or your friends hear your games.
+   - **Voicemeeter AUX** strip (SoundSpam) → **B1** on, all **A** buttons off. You still hear the sounds through Windows default → Voicemeeter Input → A1.
+4. **In Discord** → Input Device → `Voicemeeter Out B1`, Output Device → Default, and turn off Noise Suppression and Automatic Input Sensitivity as above.
+
+Basic Voicemeeter has only one virtual input, so SoundSpam uses `Voicemeeter Input` and your headphones stay the Windows default output. Older Voicemeeter versions call the Discord device `VoiceMeeter Output` instead of `Voicemeeter Out B1`.
 
 ---
 
@@ -78,7 +80,7 @@ That warning appears because the installer isn't signed with a paid certificate.
 The overlay can't draw over games running in exclusive fullscreen. Switch the game to **borderless** or **windowed** mode. Hotkeys work either way.
 
 **My friends can't hear the sounds.**
-Check that Discord's Input Device is `CABLE Output` and SoundSpam's "Output to Discord" is `CABLE Input` (with Voicemeeter: `VoiceMeeter Output` and `VoiceMeeter Input`, with B1 on for the virtual input strip). If sounds get cut off, turn off Discord's Noise Suppression and Automatic Input Sensitivity.
+Check that Discord's Input Device is `CABLE Output` and SoundSpam's "Output to Discord" is `CABLE Input` (with Voicemeeter: `Voicemeeter Out B1` and `Voicemeeter AUX Input`, with B1 on for the AUX strip; the steps for your edition are in Settings → Audio). If sounds get cut off, turn off Discord's Noise Suppression and Automatic Input Sensitivity.
 
 **Does SoundSpam collect any data?**
 No. Your sounds, settings and crash reports stay on your PC, and nothing is uploaded. SoundSpam only goes online to check for updates and to download sounds you ask for.
