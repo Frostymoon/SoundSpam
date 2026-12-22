@@ -49,7 +49,8 @@ Basic Voicemeeter has only one virtual input, so SoundSpam uses `Voicemeeter Inp
 - **Find sounds online.** Search and preview sounds from MyInstants and SoundButtons, and add them with one click.
 - **Import from links and videos.** Paste a YouTube, TikTok, Instagram, Reddit or Google Drive link, a direct audio link, or pick a video file on your PC. Keep just the moment you want.
 - **Trim and fade editor.** Cut a sound to the exact part you want, with fade in and out.
-- **Pitch and speed.** Make any sound faster, slower, higher or lower.
+- **Pitch and speed.** Make any sound faster, slower, higher or lower, and save the result as a new sound if you like.
+- **Join sounds.** Trim and pitch-shift several sounds, arrange them on an editing wave, pick the transitions and save the result as one sound.
 - **Even volume.** Optional volume normalization, so quiet clips and loud clips play at the same level.
 - **Categories and icons.** Organize sounds into categories and subcategories, with emoji or your own pictures as icons.
 - **Hear it yourself.** Sounds also play in your headphones, and previews play only for you.
@@ -67,7 +68,6 @@ Ideas we're working towards (no promises on dates):
 - **Game profiles:** different overlay looks, categories and hotkeys depending on which game you're playing.
 - **Game events:** play sounds automatically on in-game events in games that officially support it (like CS2 and Dota 2).
 - **Overlay controls:** steer the overlay with WASD.
-- **Editing:** save pitch and speed changes, and join sounds together.
 
 ---
 
