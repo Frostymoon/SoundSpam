@@ -45,7 +45,7 @@ Basic Voicemeeter has only one virtual input, so SoundSpam uses `Voicemeeter Inp
 ## Features
 
 - **Global hotkeys.** Give any sound a hotkey that works while you're in a game. A "stop all" hotkey too. A hotkey can also let its key keep working in other programs, so Numpad 0 can stop your sounds and still type a 0.
-- **Spiral overlay.** Press a hotkey and your sounds appear on a spiral around your cursor. Circle the mouse to pick one, click to play, type to search. Opens straight into a category if you like. Works over windowed and borderless games.
+- **Spiral overlay.** Press a hotkey and your sounds appear on a spiral around your cursor, or in the middle of your main screen if you prefer. Circle the mouse to pick one, click to play, type to search. Opens straight into a category if you like. Works over windowed and borderless games.
 - **Find sounds online.** Search and preview sounds from MyInstants and SoundButtons, and add them with one click.
 - **Import from links and videos.** Paste a YouTube, TikTok, Instagram, Reddit or Google Drive link, a direct audio link, or pick a video file on your PC. Keep just the moment you want.
 - **Trim and fade editor.** Cut a sound to the exact part you want, with fade in and out.
