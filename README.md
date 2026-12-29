@@ -51,7 +51,7 @@ Basic Voicemeeter has only one virtual input, so SoundSpam uses `Voicemeeter Inp
 - **Trim and fade editor.** Cut a sound to the exact part you want, with fade in and out.
 - **Pitch and speed.** Make any sound faster, slower, higher or lower, and save the result as a new sound if you like.
 - **Join sounds.** Trim and pitch-shift several sounds, arrange them on an editing wave, pick the transitions and save the result as one sound.
-- **Even volume.** Optional volume normalization, so quiet clips and loud clips play at the same level.
+- **Even volume.** Optional volume normalization, so quiet clips and loud clips play at the same level. Each sound also has its own slider, which can make it louder than the original.
 - **Categories and icons.** Organize sounds into categories and subcategories, with emoji or your own pictures as icons.
 - **Hear it yourself.** Sounds also play in your headphones, and previews play only for you.
 - **Starts with Windows** (optional), quietly in the tray, so your hotkeys are always ready.
